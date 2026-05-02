@@ -1,0 +1,8 @@
+{
+  "name": "rafals-legal-plugin",
+  "version": "0.1.0",
+  "description": "Research workflow plugin (deep research, source comparison, peer review, summarization, session logs) ported from Feynman as a generic foundation. To be legal-adapted in a later phase — see LEGAL-ADAPTATION-PLAN.md.",
+  "author": {
+    "name": "Rafal Fryc"
+  }
+}
